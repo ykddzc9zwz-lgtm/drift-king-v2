@@ -33,10 +33,8 @@ p{color:#bdc9d8;font-size:14px;line-height:1.7}button{background:#ff613d;border:
 <button id="play">進入賽道</button>
 <p class="note">建議 Chrome / Edge 桌面版｜需要網路載入 Three.js</p>
 </div></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
-<script>
-(()=> {
-const canvas=document.getElementById('game');
+<script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+(()=> {const canvas=document.getElementById('game');
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});
 renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
 renderer.setSize(innerWidth,innerHeight);
